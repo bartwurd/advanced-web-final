@@ -24,11 +24,91 @@ margin-top: 20px;
 
 footer {
     height: 200px;
-    width: 90%;
+    width: 94%;
     background: #f5c253;
+    display: flex;
 }
+
+    .footbox footer {
+      position: relative;
+      min-height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    nav {
+        display:flex;
+    }
+
+    .copyright p {
+  
+      margin-top: 20px;
+      text-align: center, bottom;
+      padding-bottom: 30px;
+    }
 
 .grid-item a img{
     max-width: 250px;
 }
+
+.norville {
+    width: 150px;
+}
+
+.norville {
+  /* 1s total loop, steps(1, end) removes interpolation, infinite repeats forever */
+  animation: bounce 1s steps(1, end) infinite;
+}
+
+@media (max-width: 1250px) {
+img.norville {
+    width: 50px;
+    margin-top: 100px;
+  }
+
+    .nes-balloon h3 {
+    font-size: 16pt;
+  }
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px); /* Moves up 20px instantly at the halfway mark */
+  }
+}
+
+.nes-btn {
+    margin-right: 50px;
+}
+
+.homenav {
+    padding-right: 20px;
+    border-right: solid rgb(84, 43, 16) 4px;
+}
+
+.aboutnav {
+    padding-left: 20px;
+}
+
+.homenav a {
+  color: rgb(84, 43, 16);
+}
+
+a:hover {
+  color: blue;
+}
+
+.aboutnav a {
+  color: rgb(84, 43, 16);
+}
+
+a:hover {
+  color: blue;
+}
+
 
