@@ -57,6 +57,7 @@ footer {
 .norville {
     width: 150px;
     height: 150px;
+    margin-top:70px;
 }
 
 .norville {
@@ -64,11 +65,12 @@ footer {
   animation: bounce 1s steps(1, end) infinite;
 }
 
-@media (max-width: 1250px) {
+@media (max-width: 576px) {
 
-    .nes-balloon h3 {
-    font-size: 16pt;
+  .norville {
+    margin-top: 380px;
   }
+
 }
 
 @keyframes bounce {
@@ -111,4 +113,16 @@ a:hover {
   color: blue;
 }
 
+.brenpic img{
+  display: block;
+  margin: 0 auto;
+  max-width: 90%;
+  height:auto;
+}
 
+.bio {
+  margin: 0 auto;
+  max-width:90%;
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
